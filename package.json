@@ -1,0 +1,16 @@
+{
+  "name": "gemini-pro-chat-netlify-blobs",
+  "version": "1.0.0",
+  "description": "A feature-rich chat interface for the Gemini API with Netlify Blobs storage.",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^7.5.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.8"
+  }
+}
